@@ -18,7 +18,7 @@ describe('OverallView', () => {
 		await page.keyboard.up('Escape');
 		await page.waitForSelector('#tooltipButton');
 
-		await page.click('#tooltipButton'); // to move to the next panel.
+		await page.click('#tooltipButton', {checkCoverage: false}); // to move to the next panel.
 		await page.waitForSelector('#virtualGridListSecond');
 		await page.keyboard.down('Escape'); // to move to the previous panel.
 		await page.keyboard.up('Escape');

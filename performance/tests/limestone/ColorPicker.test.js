@@ -13,7 +13,7 @@ describe('ColorPicker', () => {
 			await FPS();
 			await page.goto(`http://${serverAddr}/#/colorPicker`);
 			await page.waitForSelector('#colorPicker');
-			await page.click('#colorPicker'); // to move mouse on the colorPicker.
+			await page.click('#colorPicker', {checkCoverage: false}); // to move mouse on the colorPicker.
 			await page.mouse.down();
 			await new Promise(r => setTimeout(r, 100));
 			await page.mouse.up();

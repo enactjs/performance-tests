@@ -46,13 +46,13 @@
 		"qs": "^6.17.2",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1",
-		"react-router-dom": "^7.18.7",
+		"react-router-dom": "^7.18.8",
 		"shelljs": "^0.10.0"
 	},
 	"devDependencies": {
 		"cross-env": "^10.1.0",
 		"jest": "^30.5.2",
-		"puppeteer": "^25.13.0",
+		"puppeteer": "^26.3.0",
 		"serve": "^14.2.8",
 		"wait-on": "^9.5.1",
 		"web-vitals": "^6.2.3"

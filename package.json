@@ -52,13 +52,14 @@
 	"devDependencies": {
 		"cross-env": "^10.1.0",
 		"jest": "^30.5.2",
-		"puppeteer": "^26.2.0",
+		"puppeteer": "^25.13.0",
 		"serve": "^14.2.8",
 		"wait-on": "^9.5.1",
 		"web-vitals": "^6.2.3"
 	},
 	"overrides": {
 		"compression": "^1.8.2",
+		"glob": "^14.0.6",
 		"js-yaml": "^4.1.1",
 		"minimatch": "^11.0.1"
 	}

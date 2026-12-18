@@ -33,32 +33,34 @@
 	},
 	"dependencies": {
 		"@enact/agate": "^3.3.0",
-		"@enact/core": "^5.6.0",
-		"@enact/i18n": "^5.6.0",
-		"@enact/limestone": "^1.12.0",
+		"@enact/core": "^5.7.1",
+		"@enact/i18n": "^5.7.1",
+		"@enact/limestone": "^1.14.1",
 		"@enact/sandstone": "^3.0.0-alpha.4",
-		"@enact/spotlight": "^5.6.0",
-		"@enact/ui": "^5.6.0",
-		"@enact/webos": "^5.6.0",
-		"dotenv": "^18.0.7",
+		"@enact/spotlight": "^5.7.1",
+		"@enact/ui": "^5.7.1",
+		"@enact/webos": "^5.7.1",
+		"dotenv": "^18.0.10",
 		"node-fetch": "^3.3.2",
 		"prop-types": "^15.8.1",
-		"qs": "^6.16.0",
-		"react": "^19.3.0",
-		"react-dom": "^19.3.0",
-		"react-router-dom": "^7.18.4",
+		"qs": "^6.17.2",
+		"react": "^19.3.1",
+		"react-dom": "^19.3.1",
+		"react-router-dom": "^7.18.8",
 		"shelljs": "^0.10.0"
 	},
 	"devDependencies": {
 		"cross-env": "^10.1.0",
 		"jest": "^30.5.2",
-		"puppeteer": "^25.13.0",
-		"serve": "^14.2.6",
+		"puppeteer": "^26.3.0",
+		"serve": "^14.2.8",
 		"wait-on": "^9.5.1",
 		"web-vitals": "^6.2.3"
 	},
 	"overrides": {
 		"compression": "^1.8.2",
-		"js-yaml": "^4.1.1"
+		"glob": "^14.0.6",
+		"js-yaml": "^4.1.1",
+		"minimatch": "^11.0.13"
 	}
 }

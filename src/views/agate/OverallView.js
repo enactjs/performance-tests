@@ -10,10 +10,11 @@ import Scroller from '@enact/agate/Scroller';
 import Slider from '@enact/agate/Slider';
 import TooltipDecorator from '@enact/agate/TooltipDecorator';
 import {VirtualGridList} from '@enact/agate/VirtualList';
-import {svgGenerator} from '@enact/ui/internal/svg';
 import ri from '@enact/ui/resolution';
 import PropTypes from 'prop-types';
 import {useCallback, useState} from 'react';
+
+import {svgGenerator} from '../../utils';
 
 const items = [];
 

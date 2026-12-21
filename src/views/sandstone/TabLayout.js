@@ -5,8 +5,9 @@ import ImageItem from '@enact/sandstone/ImageItem';
 import Item from '@enact/sandstone/Item';
 import Scroller from '@enact/sandstone/Scroller';
 import TabLayout, {Tab} from '@enact/sandstone/TabLayout';
-import {svgGenerator} from '@enact/ui/internal/svg';
 import {scaleToRem} from '@enact/ui/resolution';
+
+import {svgGenerator} from '../../utils';
 
 const imageSrc = svgGenerator(360, 240, 'd8d8d8', '6e6e6e', '360 X 240');
 

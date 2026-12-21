@@ -9,10 +9,11 @@ import PopupTabLayout, {Tab, TabPanel, TabPanels} from '@enact/limestone/PopupTa
 import Slider from '@enact/limestone/Slider';
 import TooltipDecorator from '@enact/limestone/TooltipDecorator';
 import {VirtualGridList} from '@enact/limestone/VirtualList';
-import {svgGenerator} from '@enact/ui/internal/svg';
 import ri from '@enact/ui/resolution';
 import PropTypes from 'prop-types';
 import {useCallback, useState} from 'react';
+
+import {svgGenerator} from '../../utils';
 
 const items = [];
 

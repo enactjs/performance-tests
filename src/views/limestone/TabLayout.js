@@ -5,8 +5,9 @@ import ImageItem from '@enact/limestone/ImageItem';
 import Item from '@enact/limestone/Item';
 import Scroller from '@enact/limestone/Scroller';
 import TabLayout, {Tab} from '@enact/limestone/TabLayout';
-import {svgGenerator} from '@enact/ui/internal/svg';
 import {scaleToRem} from '@enact/ui/resolution';
+
+import {svgGenerator} from '../../utils';
 
 const imageSrc = svgGenerator(360, 240, 'd8d8d8', '6e6e6e', '360 X 240');
 

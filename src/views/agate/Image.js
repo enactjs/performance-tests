@@ -1,6 +1,7 @@
 import Image from '@enact/agate/Image';
 import kind from '@enact/core/kind';
-import {svgGenerator} from '@enact/ui/internal/svg';
+
+import {svgGenerator} from '../../utils';
 
 const ImageView = kind({
 	name: 'ImageView',

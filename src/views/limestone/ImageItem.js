@@ -1,6 +1,7 @@
 import kind from '@enact/core/kind';
 import ImageItem from '@enact/limestone/ImageItem';
-import {svgGenerator} from '@enact/ui/internal/svg';
+
+import {svgGenerator} from '../../utils';
 
 const ImageItemView = kind({
 	name: 'ImageItemView',

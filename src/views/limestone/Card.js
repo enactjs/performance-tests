@@ -1,6 +1,7 @@
 import kind from '@enact/core/kind';
 import Card from '@enact/limestone/Card';
-import {svgGenerator} from '@enact/ui/internal/svg';
+
+import {svgGenerator} from '../../utils';
 
 const imageSize = {height: 300, width: 300};
 

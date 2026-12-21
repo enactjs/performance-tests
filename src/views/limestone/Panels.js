@@ -6,9 +6,10 @@ import Item from '@enact/limestone/Item';
 import {Header, Panel, Panels} from '@enact/limestone/Panels';
 import {Scroller} from '@enact/limestone/Scroller';
 import {TabLayout} from '@enact/limestone/TabLayout';
-import {svgGenerator} from '@enact/ui/internal/svg';
 import {scale} from '@enact/ui/resolution';
 import {useCallback, useState} from 'react';
+
+import {svgGenerator} from '../../utils';
 
 const imageSrc = svgGenerator(360, 240, 'd8d8d8', '6e6e6e', '360 X 240');
 

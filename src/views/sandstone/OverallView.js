@@ -9,10 +9,11 @@ import PopupTabLayout, {Tab, TabPanel, TabPanels} from '@enact/sandstone/PopupTa
 import Slider from '@enact/sandstone/Slider';
 import TooltipDecorator from '@enact/sandstone/TooltipDecorator';
 import {VirtualGridList} from '@enact/sandstone/VirtualList';
-import {svgGenerator} from '@enact/ui/internal/svg';
 import ri from '@enact/ui/resolution';
 import PropTypes from 'prop-types';
 import {useCallback, useState} from 'react';
+
+import {svgGenerator} from '../../utils';
 
 const items = [];
 

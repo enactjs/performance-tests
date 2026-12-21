@@ -1,7 +1,8 @@
 import ImageItem from '@enact/agate/ImageItem';
 import kind from '@enact/core/kind';
-import {svgGenerator} from '@enact/ui/internal/svg';
 import ri from '@enact/ui/resolution';
+
+import {svgGenerator} from '../../utils';
 
 const ImageItemView = kind({
 	name: 'ImageItemView',

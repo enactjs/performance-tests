@@ -1,13 +1,15 @@
 import Image from '@enact/agate/Image';
 import kind from '@enact/core/kind';
 
+import {svgGenerator} from '../../utils';
+
 const ImageView = kind({
 	name: 'ImageView',
 
 	render: () => (
 		<>
 			<p>Image</p>
-			<Image id="image" src="https://placehold.co/600x600" />
+			<Image id="image" src={svgGenerator(600, 600, '7ed31d', 'ffffff', '600 X 600')} />
 		</>
 	)
 });

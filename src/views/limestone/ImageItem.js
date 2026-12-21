@@ -1,11 +1,13 @@
 import kind from '@enact/core/kind';
 import ImageItem from '@enact/limestone/ImageItem';
 
+import {svgGenerator} from '../../utils';
+
 const ImageItemView = kind({
 	name: 'ImageItemView',
 
 	render: () => (
-		<ImageItem id="imageItem" src="https://placehold.co/600x600">
+		<ImageItem id="imageItem" src={svgGenerator(600, 600, '7ed31d', 'ffffff', '600 X 600')}>
 			ImageItem Caption
 		</ImageItem>
 	)

@@ -9,6 +9,10 @@ import {TabLayout} from '@enact/sandstone/TabLayout';
 import {scale} from '@enact/ui/resolution';
 import {useCallback, useState} from 'react';
 
+import {svgGenerator} from '../../utils';
+
+const imageSrc = svgGenerator(360, 240, 'd8d8d8', '6e6e6e', '360 X 240');
+
 const PanelsView = () => {
 	const [index, setPanelIndex] = useState(0);
 
@@ -63,12 +67,12 @@ const PanelsView = () => {
 						<Scroller style={{height: scale(1000)}}>
 							<Image
 								caption="Image"
-								src="https://placehold.co/360x240/"
+								src={imageSrc}
 								style={{marginTop: '24px'}}
 							/>
 							<Image
 								caption="Image"
-								src="https://placehold.co/360x240/"
+								src={imageSrc}
 								style={{marginTop: '24px'}}
 							/>
 						</Scroller>

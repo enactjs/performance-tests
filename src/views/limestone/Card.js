@@ -1,5 +1,6 @@
 import kind from '@enact/core/kind';
 import Card from '@enact/limestone/Card';
+import {svgGenerator} from '@enact/ui/internal/svg';
 
 const imageSize = {height: 300, width: 300};
 
@@ -9,10 +10,10 @@ const CardView = kind({
 	render: () => (
 		<Card
 			id="card"
-			src="https://placehold.co/600x600"
-			imageIconSrc="https://placehold.co/64x64"
-			primaryBadgeSrc="https://placehold.co/48x48"
-			secondaryBadgeSrc="https://placehold.co/48x48"
+			src={svgGenerator(600, 600, '7ed31d', 'ffffff', '600 X 600')}
+			imageIconSrc={svgGenerator(64, 64, '7ed31d', 'ffffff', '64 X 64')}
+			primaryBadgeSrc={svgGenerator(48, 48, '7ed31d', 'ffffff', '48 X 48')}
+			secondaryBadgeSrc={svgGenerator(48, 48, '7ed31d', 'ffffff', '48 X 48')}
 			icon="list"
 			label="A secondary caption"
 			secondaryLabel="A ternary caption"

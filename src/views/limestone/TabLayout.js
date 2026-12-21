@@ -5,14 +5,17 @@ import ImageItem from '@enact/limestone/ImageItem';
 import Item from '@enact/limestone/Item';
 import Scroller from '@enact/limestone/Scroller';
 import TabLayout, {Tab} from '@enact/limestone/TabLayout';
+import {svgGenerator} from '@enact/ui/internal/svg';
 import {scaleToRem} from '@enact/ui/resolution';
+
+const imageSrc = svgGenerator(360, 240, 'd8d8d8', '6e6e6e', '360 X 240');
 
 const images = new Array(20).fill().map((_, i) => (
 	<ImageItem
 		inline
 		key={`image${i}`}
 		label="ImageItem label"
-		src="https://placehold.co/360x240/"
+		src={imageSrc}
 		style={{
 			width: scaleToRem(384),
 			height: scaleToRem(294)
